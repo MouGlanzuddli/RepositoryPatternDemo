@@ -1,0 +1,6 @@
+﻿namespace RepoPattern.Repository
+{
+    internal class EmployeeRepository : IEmployeeRepository
+    {
+    }
+}

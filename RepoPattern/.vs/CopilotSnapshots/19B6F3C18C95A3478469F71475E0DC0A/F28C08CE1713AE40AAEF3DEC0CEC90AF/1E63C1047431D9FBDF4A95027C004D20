@@ -1,0 +1,6 @@
+﻿namespace RepoPattern.Dtos
+{
+    internal class EmployeeForUpdateDto
+    {
+    }
+}

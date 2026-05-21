@@ -1,0 +1,14 @@
+﻿using RepoPattern.Model;
+
+namespace RepoPattern.Repository
+{
+    internal class CompanyRepository : ICompanyRepository
+    {
+        private RepositoryContext repositoryContext;
+
+        public CompanyRepository(RepositoryContext repositoryContext)
+        {
+            this.repositoryContext = repositoryContext;
+        }
+    }
+}
